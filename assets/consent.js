@@ -45,7 +45,7 @@
   const ensureStyles=()=>{
     if(document.getElementById('mtr-consent-css'))return;
     const l=document.createElement('link');
-    l.id='mtr-consent-css';l.rel='stylesheet';l.href='/assets/consent.css?v=20261130-1';
+    l.id='mtr-consent-css';l.rel='stylesheet';l.href='/assets/consent.css?v=20261130-2';
     document.head.appendChild(l);
   };
 
