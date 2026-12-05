@@ -3,14 +3,14 @@
   "source": "RED BICA / OpacDiscovery",
   "source_mode": "public GET only",
   "author_slug": "brian-weiss",
-  "last_checked": "2026-12-04T06:03:17Z",
+  "last_checked": "2026-12-05T14:32:14Z",
   "refresh_target": "daily",
   "notice": "Disponibilidad actualizada una vez al día. Recomendamos llamar a la biblioteca antes de desplazarse.",
   "records_checked": 110,
   "works": {
     "muchas-vidas-muchos-maestros": {
       "copies": 92,
-      "available": 81,
+      "available": 82,
       "islands": {
         "FV": {
           "name": "Fuerteventura",
@@ -85,7 +85,7 @@
         "GC": {
           "name": "Gran Canaria",
           "copies": 33,
-          "available": 26,
+          "available": 27,
           "libraries": {
             "GC12": {
               "name": "La Oliva. Red de Bibliotecas Públicas Municipales",
@@ -454,13 +454,13 @@
             "GC19": {
               "name": "Telde. Red de Bibliotecas Públicas Municipales",
               "copies": 1,
-              "available": 0,
+              "available": 1,
               "branches": {
                 "149": {
                   "name": "Agaete",
                   "location_code": "S-149",
                   "copies": 1,
-                  "available": 0,
+                  "available": 1,
                   "contact": {
                     "address": null,
                     "phone": null,
@@ -6651,7 +6651,7 @@
       "work_slug": "muchas-vidas-muchos-maestros",
       "permalink": "https://red-bica.bibliotecadecanarias.org/OpacDiscovery/public/catalog/detail/b2FpOmJpYmxpb2dyYXBoaWM6ZXMuYmFyYXR6LmJpY2EvMjY1Mzgy",
       "copies_total": 8,
-      "copies_available": 7,
+      "copies_available": 8,
       "copies": [
         {
           "copy_id": "971547361",
@@ -6717,8 +6717,8 @@
           "branch_name": "Agaete",
           "island_code": "GC",
           "island": "Gran Canaria",
-          "status": "Disponible después de: 11/12/2026",
-          "available": false,
+          "status": "Disponible",
+          "available": true,
           "reserves": 0,
           "location": "Sala de Lectura",
           "signature": "129 WEI muc",
